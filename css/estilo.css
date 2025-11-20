@@ -1,0 +1,1203 @@
+/* ------ ESTILO GLOBAL ------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Incluye padding y border en el tamaño total */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+/* ------ IMÁGENES ------ */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ------- CABECERA ------- */
+header {
+    background-color: #8a1719;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Logo de la UGR con altura fija y centrado */
+.logougr img {
+    height: 170px;
+    margin: 0 auto 30px;
+    display: block;
+}
+
+/* --- FORMULARIO CONFIGURACIÓN  --- */
+.config-admin {
+    background-color: #f7f7f7;
+    padding: 25px;
+    max-width: 600px;
+    margin: 40px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(138, 23, 25, 0.3);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Título del formulario */
+.config-admin h3 {
+    color: #8a1719;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+/* Etiquetas con margen inferior y peso */
+.config-admin label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #4a4a4a;
+}
+
+/* Inputs text, time y file con ancho completo, borde y padding */
+.config-admin input[type="text"],
+.config-admin input[type="time"],
+.config-admin input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Cambio de borde al enfocar */
+.config-admin input[type="text"]:focus,
+.config-admin input[type="time"]:focus,
+.config-admin input[type="file"]:focus {
+    border-color: #8a1719;
+    outline: none;
+}
+
+/* Botón submit con fondo corporativo, texto blanco y tamaño */
+.config-admin button[type="submit"] {
+    background-color: #8a1719;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+}
+
+/* Hover para botón submit */
+.config-admin button[type="submit"]:hover {
+    background-color: #b22328;
+}
+
+/* Lista de errores sin estilo de lista por defecto */
+.config-admin .errores ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+/* Color rojo para mensajes de error y espaciado */
+.config-admin .errores li {
+    color: #b22328;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* Pequeño margen y color para párrafos de confirmación */
+.config-admin p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.config-admin img {
+    max-height: 100px;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+*/
+form > p {
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* ------- MENÚ ------ */
+nav {
+    background-color: #eee;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+/* Logo en menú con tamaño fijo  */
+nav>img {
+    height: 50px;
+    flex-shrink: 0;
+}
+
+/* Links del menú */
+nav a {
+    text-decoration: none;
+    color: #7B1214;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+/* El primer link sin margen izquierdo */
+nav a:first-of-type {
+    margin-left: 0;
+}
+
+/* Hover en links: cambio de color y subrayado */
+nav a:hover {
+    color: #B53032;
+    text-decoration: underline;
+}
+
+/* ------- CONTENIDO PRINCIPAL------- */
+.Contenido {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ------- MAIN: área principal ------- */
+main {
+    flex: 4;
+    background-color: #fff;
+    padding: 20px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #333;
+}
+
+/* descripción con fondo claro y borde suave */
+main.main-inicio .Descripción {
+    background-color: #f9f1e7;
+    border: 1px solid #d1b899;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* Texto de descripción con tamaño legible y justificado */
+main.main-inicio .Descripción p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Contenedor centrado para imagen destacada */
+main.main-inicio .Imagen {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Imagen principal con tamaño máximo y bordes redondeados */
+main.main-inicio .Imagen img {
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Contenedor de enlaces con flex y espacio */
+main.main-inicio .Enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/* Título de sección con color destacado y borde inferior */
+main.main-inicio .Enlaces h2 {
+    width: 100%;
+    color: #7B1214;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #B53032;
+    padding-bottom: 5px;
+    font-weight: 600;
+}
+
+/* Cada enlace es un bloque flexible con fondo y borde */
+main.main-inicio .Enlaces a {
+    flex: 1 1 28%;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+}
+
+/* Hover en enlaces cambia fondo y texto para resaltar */
+main.main-inicio .Enlaces a:hover {
+    background-color: #B53032;
+    color: white;
+}
+
+/* Imágenes en enlaces con bordes y margen inferior */
+main.main-inicio .Enlaces a img {
+    border-radius: 6px;
+    margin-bottom: 10px;
+    margin-inline: auto;
+}
+
+/* Texto dentro de enlaces*/
+main.main-inicio .Enlaces a p {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* ----SALAS---- */
+
+/* Título general */
+main.main-salas h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #7B1214;
+    border-bottom: 2px solid #B53032;
+    padding-bottom: 10px;
+}
+
+/* Estilos para cada tabla/sala */
+main.main-salas table {
+    width: 100%;
+    margin-bottom: 40px;
+    border-collapse: collapse;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Celdas de contenido */
+main.main-salas td {
+    padding: 20px;
+    vertical-align: top;
+}
+
+/* Imágenes */
+main.main-salas img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Información de la sala */
+main.main-salas h2 {
+    margin-top: 0;
+    color: #B53032;
+    font-size: 1.4rem;
+}
+
+main.main-salas p {
+    margin: 8px 0;
+}
+
+/* Formulario de comentarios */
+main.main-salas form {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+main.main-salas textarea {
+    width: 100%;
+    resize: vertical;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif6px;
+    border: 1px solid #bbb;
+    margin-top: 5px;
+}
+
+
+
+/* PERFIL */
+
+/* Título con fondo , texto blanco y centrado */
+.main-perfil h1 {
+    background-color: #7B1214;
+    color: white;
+    padding: 10px 15px;
+    font-size: 1.5rem;
+    border-radius: 5px 5px 0 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Formulario general: borde, fondo blanco, centrado y con padding */
+.main-perfil form {
+    border: 2px solid darkgrey;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Campos no modificables: fondo gris, borde y padding */
+.main-perfil .no_modificable {
+    background-color: #e0e0e0;
+    border: 1px solid #aaa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* Etiquetas negrita y color oscuro en secciones no modificables */
+.main-perfil .no_modificable label {
+    font-weight: bold;
+    color: #444;
+}
+
+/* Inputs readonly con fondo claro, borde y padding */
+.main-perfil .no_modificable input[readonly] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #f0f0f0;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+/* Campos modificables con fondo claro marrón, borde y flex layout */
+.main-perfil .modificable {
+    background-color: #f5e8d4;
+    border: 1px solid #7B4F24;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Contenedores flexibles para campos y foto */
+.main-perfil .modificable .campo,
+.main-perfil .modificable .foto {
+    flex: 1 1 300px;
+    min-width: 250px;
+}
+
+/* Etiquetas con márgenes y color marrón */
+.main-perfil label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #5a3a0a;
+}
+
+/* Inputs y selects con estilo uniforme, padding y margen inferior */
+.main-perfil input[type="text"],
+.main-perfil input[type="email"],
+.main-perfil input[type="password"],
+.main-perfil input[type="file"],
+.main-perfil input[type="date"],
+.main-perfil select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: white;
+    margin-bottom: 10px;
+}
+
+/* Contenedor de fotografía en columna */
+.main-perfil .foto {
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Mensajes de error en rojo y tamaño pequeño */
+.main-perfil .error {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* Contenedor para botón enviar centrado con margen arriba */
+.main-perfil .enviar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Botón enviar con fondo marrón, texto blanco y transición */
+.main-perfil button[type="submit"] {
+    background-color: #7B4F24;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+/* Cambio de color al pasar el cursor sobre el botón */
+.main-perfil button[type="submit"]:hover {
+    background-color: #a46b1f;
+}
+
+
+
+/* RESERVAS */
+
+/* Selector de fecha centrado con margen inferior */
+main.main-reservas .selector-fecha {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Formulario selector fecha */
+main.main-reservas .selector-fecha form {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Inputs, botones y enlaces del selector con estilos similares */
+main.main-reservas .selector-fecha input[type="date"],
+main.main-reservas .selector-fecha button,
+main.main-reservas .selector-fecha a {
+    padding: 6px 10px;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    color: #333;
+    text-decoration: none;
+}
+
+/* Hover para botones y enlaces en selector de fecha */
+main.main-reservas .selector-fecha button:hover,
+main.main-reservas .selector-fecha a:hover {
+    background-color: #e0e0e0;
+}
+
+/* Tabla de reservas con ancho completo, sin espacios entre bordes */
+main.main-reservas .tabla-reservas table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+/* Celdas con borde, padding y texto centrado vertical y horizontalmente */
+main.main-reservas .tabla-reservas th,
+main.main-reservas .tabla-reservas td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Estilo para encabezados con fondo claro y texto oscuro */
+main.main-reservas .tabla-reservas th {
+    background-color: #f9f1e7;
+    color: #7B1214;
+}
+
+/* Celdas no reservables con fondo gris y texto tenue */
+main.main-reservas .no-reservable td {
+    background-color: #eee;
+    color: #888;
+}
+
+/* Reservas propias con fondo y borde marrón */
+main.main-reservas .reserva-propia {
+    background-color: #f3e3d3;
+    border: 1px solid #7B4F24;
+}
+
+/* Reservas de otros con fondo y borde rojizo */
+main.main-reservas .reserva-otro {
+    background-color: #f4c6c7;
+    border: 1px solid #B53032;
+}
+
+/* Leyenda con espacio, texto pequeño y centrado */
+main.main-reservas .leyenda {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cuadrados de color para leyenda con borde */
+main.main-reservas .leyenda span {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+}
+
+/* Colores específicos para leyenda según tipo de reserva */
+main.main-reservas .leyenda-propia {
+    background-color: #f3e3d3;
+    border: 1px solid #7B4F24;
+}
+
+main.main-reservas .leyenda-otro {
+    background-color: #f4c6c7;
+    border: 1px solid #B53032;
+}
+
+main.main-reservas .leyenda-no {
+    background-color: #eee;
+    border: 1px solid #ccc;
+}
+
+/* Indicador visual para info de sala: cursor pointer y texto subrayado */
+.sala-info {
+    cursor: pointer;
+    color: #7B1214;
+    font-weight: bold;
+    text-decoration: underline dotted;
+}
+
+/* BUSCAR RESERVAS */
+
+/* Título de buscar reservas con color y borde inferior */
+main.main-buscar_reservas h2 {
+    color: #7B1214;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #B53032;
+    padding-bottom: 5px;
+}
+
+/* Formulario de búsqueda con fondo claro, borde y padding */
+main.main-buscar_reservas form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #f9f1e7;
+    border: 1px solid #d1b899;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* Etiquetas de formulario con ancho completo y color */
+main.main-buscar_reservas label {
+    font-weight: bold;
+    color: #5a3a0a;
+    width: 100%;
+}
+
+/* Inputs y selects con padding, borde y tamaño fijo */
+main.main-buscar_reservas input[type="text"],
+main.main-buscar_reservas input[type="date"],
+main.main-buscar_reservas input[type="number"],
+main.main-buscar_reservas select {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: white;
+    width: 250px;
+}
+
+/* Botón enviar con fondo marrón y transición */
+main.main-buscar_reservas button[type="submit"] {
+    background-color: #7B4F24;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover del botón enviar */
+main.main-buscar_reservas button[type="submit"]:hover {
+    background-color: #a46b1f;
+}
+
+/* Tabla de resultados con borde, fondo blanco y bordes redondeados */
+main.main-buscar_reservas table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.95rem;
+}
+
+/* Celdas con padding, borde y texto centrado */
+main.main-buscar_reservas th,
+main.main-buscar_reservas td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Encabezados con fondo claro y color marrón */
+main.main-buscar_reservas th {
+    background-color: #f9f1e7;
+    color: #7B1214;
+    font-weight: 600;
+}
+
+/* Paginación centrada con margen superior */
+main.main-buscar_reservas .paginacion {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Enlaces de paginación con margen, padding y borde */
+main.main-buscar_reservas .paginacion a {
+    margin: 0 5px;
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #eee;
+    color: #7B1214;
+    font-weight: bold;
+}
+
+/* Hover en enlaces de paginación */
+main.main-buscar_reservas .paginacion a:hover {
+    background-color: #B53032;
+    color: white;
+}
+
+/* Estilo para página activa en paginación */
+main.main-buscar_reservas .paginacion a[style*="font-weight:bold"] {
+    background-color: #7B1214;
+    color: white;
+}
+
+
+/* ---------- FORMULARIO DE RESERVA EMERGENTE ---------- */
+
+main.main-reservas .reserva {
+    display: none;
+    position: fixed;
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1001;
+    max-width: 350px;
+    width: 90%;
+    font-family: Arial, Helvetica, sans-serif;
+    size: 0.95rem;
+}
+
+main.main-reservas .reserva h3 {
+    margin-top: 0;
+    color: #7B1214;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+main.main-reservas .reserva label {
+    display: block;
+    margin: 8px 0 4px;
+    font-weight: bold;
+    color: #333;
+}
+
+main.main-reservas .reserva input[type="time"],
+main.main-reservas .reserva input[type="text"] {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+main.main-reservas .reserva button {
+    padding: 6px 12px;
+    margin-right: 10px;
+    background-color: #7B4F24;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main.main-reservas .reserva button:hover {
+    background-color: #a46b1f;
+}
+
+
+/* ------VER LOGS ------- */
+
+main.main-ver_logs {
+    padding: 2rem;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #333;
+}
+
+/* Título */
+main.main-ver_logs h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #7B1214;
+    border-bottom: 2px solid #B53032;
+    padding-bottom: 0.5rem;
+}
+
+/* Tabla */
+main.main-ver_logs table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f9f1e7;
+    border: 1px solid #d1b899;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.95rem;
+}
+
+/* Encabezados */
+main.main-ver_logs th {
+    background-color: #f9f1e7;
+    font-weight: bold;
+    color: #7B1214;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1b899;
+    text-align: left;
+}
+
+/* Celdas */
+main.main-ver_logs td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1b899;
+    text-align: left;
+    background-color: #fff;
+}
+
+/* Filas alternas */
+main.main-ver_logs tr:nth-child(even) td {
+    background-color: #f5e8d4;
+}
+
+/* Hover fila */
+main.main-ver_logs tr:hover td {
+    background-color: #662522;
+    color: #eee
+}
+
+
+/* ------ OPERACIONES BBDD ------ */
+
+main.main-operaciones_bbdd {
+    padding: 2rem;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #333;
+  }
+  
+  main.main-operaciones_bbdd h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #7B1214;
+    border-bottom: 2px solid #B53032;
+    padding-bottom: 0.5rem;
+  }
+  
+  /* Botones */
+  main.main-operaciones_bbdd .acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  main.main-operaciones_bbdd .acciones a {
+    display: block;
+    text-decoration: none;
+    background-color: #B53032;
+    color: #fff;
+    padding: 0.9rem 1.2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  main.main-operaciones_bbdd .acciones a:hover {
+    background-color: #7B1214;
+    transform: translateY(-2px);
+  }
+  
+  main.main-operaciones_bbdd .acciones a:active {
+    background-color: #661010;
+    transform: scale(0.98);
+  }
+  
+/* -------- RESPONSIVE -------- */
+@media (max-width: 768px) {
+    .main-perfil .modificable {
+        flex-direction: column;
+    }
+
+    .main-perfil input[type="text"],
+    .main-perfil input[type="email"],
+    .main-perfil input[type="password"],
+    .main-perfil input[type="file"],
+    .main-perfil input[type="date"],
+    .main-perfil select {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+/* ------- ASIDE ------- */
+/* Estilo general del aside: fondo claro, borde marrón, padding y texto oscuro */
+aside {
+    flex: 1;
+    background: #f3e9d2;
+    border: 2px solid #7B4F24;
+    padding: 25px;
+    border-radius: 10px;
+    color: #5a3a0a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Espaciado y fondo para secciones internas del aside */
+aside>div,
+aside section.login,
+aside section.admin {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #fff8e1;
+    border-radius: 8px;
+    border: 1px solid #a67c00;
+}
+
+/* Párrafos dentro del aside: margen abajo, texto negrita y color marrón */
+aside p {
+    margin: 0 0 12px;
+    font-weight: 600;
+    font-size: 1em;
+    color: #6b4e1c;
+}
+
+/* Botones: ancho completo, color de fondo marrón oscuro, texto blanco, bordes redondeados */
+.boton {
+    margin-top: 12px;
+    width: 100%;
+    padding: 12px;
+    font-weight: 700;
+    font-size: 1em;
+    color: white;
+    background-color: #7B4F24;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Cambio de color y texto al pasar el cursor sobre el botón */
+.boton:hover {
+    background-color: #a46b1f;
+    color: #fffbea;
+}
+
+
+
+/* ------- PIE DE PÁGINA ------- */
+/* Footer con diseño flexible, separación entre elementos y fondo gris claro */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f2f2f2;
+    padding: 15px 25px;
+    border-top: 2px solid #7B1214;
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Secciones internas del footer: ancho flexible, mínimo ancho y texto centrado */
+footer section {
+    flex: 1 1 30%;
+    min-width: 180px;
+    text-align: center;
+}
+
+/* Enlaces en footer con color marrón oscuro y sin subrayado */
+footer section a {
+    color: #7B1214;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Subrayado y cambio de color al pasar el cursor por enlaces del footer */
+footer section a:hover {
+    text-decoration: underline;
+    color: #B53032;
+}
+
+
+
+
+/*----- RESPONSIVE -----*/
+/* Ajustes para pantallas menores a 992px */
+@media screen and (max-width: 992px) {
+    /* Nav en columna con espacio entre elementos */
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+  
+    /* Logo más pequeño */
+    nav > img {
+      height: 40px;
+    }
+  
+    /* Links sin margen a la izquierda */
+    nav a {
+      margin-left: 0;
+    }
+  
+    /* Contenido principal en columna y con separación */
+    .Contenido {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Aside ocupa todo el ancho sin flotados */
+    aside {
+      width: 100%;
+      float: none;
+      margin: 0 auto 20px auto;
+      box-sizing: border-box;
+    }
+  
+    /* Enlaces en main-inicio con 45% de ancho */
+    main.main-inicio .Enlaces a {
+      flex: 1 1 45%;
+    }
+  
+    /* Formulario perfil en columna */
+    main.main-perfil .modificable {
+      flex-direction: column;
+    }
+  
+    /* Campos del perfil con ancho total y sin mínimo */
+    main.main-perfil .modificable .campo,
+    main.main-perfil .modificable .foto {
+      flex: 1 1 100%;
+      min-width: unset;
+    }
+  
+    /* Celdas tabla salas en bloque para mejor lectura */
+    main.main-salas td {
+      display: block;
+      width: 100%;
+    }
+  
+    /* Selector fecha en columna y elementos con ancho total */
+    main.main-reservas .selector-fecha form {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    main.main-reservas .selector-fecha input[type="date"],
+    main.main-reservas .selector-fecha button,
+    main.main-reservas .selector-fecha a {
+      width: 100%;
+    }
+
+    /* Footer más compacto y texto centrado */
+    footer {
+      padding: 15px 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  }
+  
+/* Ajustes para pantallas menores a 600px */
+@media screen and (max-width: 600px) {
+    /* Menor padding en header */
+    header {
+      padding: 15px 10px;
+    }
+  
+    /* Logo más pequeño y margen inferior */
+    .logougr img {
+      height: 120px;
+      margin-bottom: 20px;
+    }
+  
+    /* Nav con padding reducido */
+    nav {
+      padding: 10px;
+    }
+  
+    /* Padding reducido en main */
+    main {
+      padding: 15px 10px;
+    }
+
+    /* Aside ocupa todo el ancho sin flotados */
+    aside {
+      width: 100%;
+      float: none;
+      margin: 0 auto 20px auto;
+      box-sizing: border-box;
+    }
+
+    /* Footer con padding reducido y texto centrado */
+    footer {
+      padding: 15px 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  
+    /* Enlaces en main-inicio a ancho total */
+    main.main-inicio .Enlaces a {
+      flex: 1 1 100%;
+    }
+  
+    /* Imagen ajustada a máximo 100% */
+    main.main-inicio .Imagen img {
+      max-width: 100%;
+    }
+  
+    /* Títulos más pequeños para salas y perfil */
+    main.main-salas h1,
+    .main-perfil h1 {
+      font-size: 1.3rem;
+    }
+  
+    /* Subtítulos más pequeños para salas */
+    main.main-salas h2 {
+      font-size: 1.2rem;
+    }
+  
+    /* Tabla reservas con fuente más pequeña */
+    main.main-reservas .tabla-reservas table,
+    main.main-reservas .tabla-reservas th,
+    main.main-reservas .tabla-reservas td {
+      font-size: 0.8rem;
+    }
+  
+    /* Celdas tabla reservas con menos padding */
+    main.main-reservas .tabla-reservas th,
+    main.main-reservas .tabla-reservas td {
+      padding: 4px 6px;
+    }
+  
+    /* Menor espacio entre elementos del selector fecha */
+    main.main-reservas .selector-fecha form {
+      gap: 5px;
+    }
+  }
+
+/* Mensajes de éxito con fondo verde claro y texto centrado */
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #c3e6cb;
+    max-width: 600px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* Mensajes de error con fondo rojo claro y texto centrado */
+.mensaje-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #f5c6cb;
+    max-width: 600px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* Contenedor para confirmación de reserva con fondo claro y borde */
+.reserva-confirmar {
+    max-width: 400px;
+    margin: 20px auto;
+    background: #fffbea;
+    border: 1px solid #aaa25f;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Título dentro del contenedor de confirmación */
+.reserva-confirmar h3 {
+    margin-top: 0;
+    color: #7B4F24;
+}
+
+/* Botones dentro del contenedor con margen a la derecha */
+.reserva-confirmar button {
+    margin-right: 10px;
+}
